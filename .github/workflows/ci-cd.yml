@@ -34,6 +34,6 @@ jobs:
           docker build -t ${{ secrets.DOCKER_USERNAME }}/holamundo:latest .
           docker push ${{ secrets.DOCKER_USERNAME }}/holamundo:latest
 
-      - name: Deploy en Render (u otro servicio)
+      - name: Deploy en Render
         run: |
-          curl -X POST "$RENDER_DEPLOY_HOOK"
+          curl -X POST "https://api.render.com/deploy/srv-d2jmrsbuibrs7391hi00?key=OhcMxzftE5M"
